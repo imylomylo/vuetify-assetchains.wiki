@@ -14,3 +14,7 @@ vue add vuetify
 
 npm run serve
 ```
+
+```
+vue add router
+```
